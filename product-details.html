@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midnight Rose | ISPHILO FRAGANCE</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .product-details-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            margin-top: 60px;
+        }
+        .product-main-image {
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 3/4;
+            background: var(--white);
+        }
+        .product-main-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .note-item {
+            text-align: center;
+            padding: 20px;
+            background: var(--white);
+            border: 1px solid var(--gray);
+        }
+        .note-icon {
+            font-size: 24px;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+        @media (max-width: 992px) {
+            .product-details-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SEARCH OVERLAY -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-close" id="closeSearch"><i class="fas fa-times"></i></div>
+        <div class="search-input-container">
+            <input type="text" id="searchInput" placeholder="Search for your signature scent...">
+            <div class="search-results" id="searchResults">
+                <!-- Results will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/27766834283" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- HEADER -->
+    <header id="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo-container">
+                <img src="Images/LOGO.jpg" alt="ISPHILO Logo" class="logo-img">
+                <div class="logo-text">ISPHILO <span>FRAGANCE</span></div>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="specials.html">Specials</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="nav-icons">
+                <a href="javascript:void(0)" id="openSearch"><i class="fas fa-search"></i></a>
+                <a href="login.html"><i class="fas fa-user"></i></a>
+                <a href="cart.html" style="position: relative;">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PRODUCT DETAILS SECTION -->
+    <section class="section" style="padding-top: 180px;">
+        <div class="container">
+            <nav style="margin-bottom: 40px;">
+                <p style="font-family: 'Montserrat', sans-serif; font-size: 11px; letter-spacing: 2px; text-transform: uppercase;">
+                    <a href="index.html" style="text-decoration: none; color: var(--charcoal); opacity: 0.5;">Home</a> / 
+                    <a href="shop.html" style="text-decoration: none; color: var(--charcoal); opacity: 0.5;">Shop</a> / 
+                    <span style="color: var(--gold);">Midnight Rose</span>
+                </p>
+            </nav>
+
+            <div class="product-details-grid">
+                <!-- Product Image -->
+                <div class="product-main-image">
+                    <img src="Images/IMG-20260316-WA0035.jpg" alt="Midnight Rose">
+                    <div class="product-badge">Best Seller</div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-info-section">
+                    <p class="section-subtitle">Ladies Fragrances</p>
+                    <h1 style="font-family: 'Cormorant Garamond', serif; font-size: 56px; margin-bottom: 20px; text-transform: none;">Midnight Rose</h1>
+                    
+                    <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 30px;">
+                        <div style="color: var(--gold); font-size: 14px; letter-spacing: 3px;">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <span style="font-family: 'Montserrat', sans-serif; font-size: 12px; opacity: 0.6;">(12 Customer Reviews)</span>
+                    </div>
+
+                    <div style="margin-bottom: 40px;">
+                        <span style="font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; color: var(--gold);">R 495.00</span>
+                        <span style="font-family: 'Cormorant Garamond', serif; font-size: 24px; text-decoration: line-through; opacity: 0.3; margin-left: 15px;">R 550.00</span>
+                    </div>
+
+                    <p style="font-size: 18px; line-height: 1.8; margin-bottom: 40px; opacity: 0.8;">
+                        A deep, mysterious floral scent perfect for evening wear. Midnight Rose combines the delicate essence of blooming roses with sophisticated dark undertones, creating an unforgettable olfactory signature that lingers with elegance.
+                    </p>
+
+                    <div style="margin-bottom: 50px;">
+                        <h4 style="font-family: 'Montserrat', sans-serif; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 20px;">Fragrance Notes</h4>
+                        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px;">
+                            <div class="note-item">
+                                <div class="note-icon"><i class="fas fa-wind"></i></div>
+                                <p style="font-family: 'Montserrat', sans-serif; font-size: 10px; letter-spacing: 1px; text-transform: uppercase;">Top: Pink Pepper</p>
+                            </div>
+                            <div class="note-item">
+                                <div class="note-icon"><i class="fas fa-spa"></i></div>
+                                <p style="font-family: 'Montserrat', sans-serif; font-size: 10px; letter-spacing: 1px; text-transform: uppercase;">Heart: Rose</p>
+                            </div>
+                            <div class="note-item">
+                                <div class="note-icon"><i class="fas fa-seedling"></i></div>
+                                <p style="font-family: 'Montserrat', sans-serif; font-size: 10px; letter-spacing: 1px; text-transform: uppercase;">Base: Vanilla</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 20px; align-items: center;">
+                        <div style="display: flex; align-items: center; border: 1px solid var(--gray); padding: 5px;">
+                            <button onclick="decrementQty()" style="background: none; border: none; padding: 10px 15px; cursor: pointer;"><i class="fas fa-minus"></i></button>
+                            <input type="number" id="qty" value="1" min="1" style="width: 50px; text-align: center; border: none; font-family: 'Montserrat', sans-serif;">
+                            <button onclick="incrementQty()" style="background: none; border: none; padding: 10px 15px; cursor: pointer;"><i class="fas fa-plus"></i></button>
+                        </div>
+                        <button onclick="addToCart('Midnight Rose', 495)" class="btn btn-light" style="flex: 1; padding: 18px;">Add to Shopping Bag</button>
+                    </div>
+
+                    <div style="margin-top: 40px; padding-top: 30px; border-top: 1px solid var(--gray); display: flex; gap: 30px;">
+                        <p style="font-family: 'Montserrat', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase;"><i class="fas fa-truck" style="color: var(--gold); margin-right: 10px;"></i> Fast Delivery</p>
+                        <p style="font-family: 'Montserrat', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase;"><i class="fas fa-undo" style="color: var(--gold); margin-right: 10px;"></i> Easy Returns</p>
+                        <p style="font-family: 'Montserrat', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase;"><i class="fas fa-shield-alt" style="color: var(--gold); margin-right: 10px;"></i> Secure Payment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RELATED PRODUCTS -->
+    <section class="section" style="background: var(--white);">
+        <div class="container">
+            <div class="section-header text-center">
+                <p class="section-subtitle">You May Also Like</p>
+                <h2 class="section-title">Related Fragrances</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="product-grid" style="grid-template-columns: repeat(4, 1fr);">
+                <!-- Related items... -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="Images/IMG-20260316-WA0037.jpg" alt="Summer Breeze">
+                        <div class="product-overlay">
+                            <div class="product-actions">
+                                <button><i class="fas fa-shopping-bag"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Ladies Fragrances</p>
+                        <h5 class="product-name">Summer Breeze</h5>
+                        <p class="product-price">R 450.00</p>
+                    </div>
+                </div>
+                <!-- ... other related items ... -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about reveal">
+                    <a href="index.html" class="logo-container" style="color: white; margin-bottom: 20px; display: flex;">
+                        <img src="Images/LOGO.jpg" alt="ISPHILO Logo" style="height: 40px; margin-right: 15px;">
+                        <div class="logo-text" style="color: white;">ISPHILO <span style="color: var(--gold);">FRAGANCE</span></div>
+                    </a>
+                    <p>
+                        Premium fragrance brand established in 2018, dedicated to providing 
+                        high-quality, long-lasting fragrances for the modern individual.
+                    </p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/isphilo/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/iqabunga_isphilo/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@iphilo_fragrance" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/27766834283" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links reveal">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop All</a></li>
+                        <li><a href="specials.html">Specials</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="fragrance-guide.html">Fragrance Guide</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links reveal">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="order-tracking.html">Track Order</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact reveal">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Fragrance Lane, Scent City</p>
+                    <p><i class="fas fa-phone"></i> +27 76 683 4283</p>
+                    <p><i class="fas fa-envelope"></i> info@isphilo.co.za</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 <span>ISPHILO FRAGANCE</span>. All rights reserved. Est. 2018</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal();
+
+        $(window).scroll(function() {
+            if ($(window).scrollTop() > 50) {
+                $('#header').addClass('scrolled');
+            } else {
+                $('#header').removeClass('scrolled');
+            }
+        });
+
+        $('.mobile-menu-toggle').click(function() {
+            $('.nav-menu').toggleClass('active');
+            $(this).find('i').toggleClass('fa-bars fa-times');
+        });
+
+        function incrementQty() {
+            let qty = parseInt($('#qty').val());
+            $('#qty').val(qty + 1);
+        }
+
+        function decrementQty() {
+            let qty = parseInt($('#qty').val());
+            if (qty > 1) $('#qty').val(qty - 1);
+        }
+
+        function addToCart(name, price) {
+            let count = parseInt($('.cart-count').text());
+            let qty = parseInt($('#qty').val());
+            $('.cart-count').text(count + qty);
+            alert(name + ' added to cart!');
+        }
+
+        // Search Functionality
+        const products = [
+            { name: 'Midnight Rose', price: 495, category: 'Ladies Fragrances', image: 'Images/IMG-20260316-WA0035.jpg' },
+            { name: 'Oceanic Blue', price: 600, category: "Men's Colognes", image: 'Images/IMG-20260316-WA0036.jpg' },
+            { name: 'Summer Breeze', price: 450, category: 'Ladies Fragrances', image: 'Images/IMG-20260316-WA0037.jpg' },
+            { name: 'Midnight Leather', price: 650, category: "Men's Colognes", image: 'Images/IMG-20260316-WA0038.jpg' }
+        ];
+
+        $('#openSearch').click(function() {
+            $('#searchOverlay').fadeIn();
+            $('#searchInput').focus();
+            $('body').css('overflow', 'hidden');
+        });
+
+        $('#closeSearch').click(function() {
+            $('#searchOverlay').fadeOut();
+            $('body').css('overflow', 'auto');
+        });
+
+        $('#searchInput').on('input', function() {
+            const query = $(this).val().toLowerCase();
+            const results = products.filter(p => p.name.toLowerCase().includes(query) || p.category.toLowerCase().includes(query));
+            
+            let html = '';
+            results.forEach(p => {
+                html += `
+                    <div class="product-card" onclick="window.location.href='product-details.html'">
+                        <div class="product-image" style="height: 200px;">
+                            <img src="${p.image}" alt="${p.name}">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">${p.category}</p>
+                            <h5 class="product-name">${p.name}</h5>
+                            <p class="product-price">R ${p.price}.00</p>
+                        </div>
+                    </div>
+                `;
+            });
+            $('#searchResults').html(html);
+        });
+    </script>
+</body>
+</html>

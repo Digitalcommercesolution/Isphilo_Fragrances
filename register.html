@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | ISPHILO FRAGANCE</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .auth-wrapper {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--cream);
+            padding: 60px 20px;
+        }
+        .auth-card {
+            background: var(--white);
+            width: 100%;
+            max-width: 600px;
+            padding: 60px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+        .form-group {
+            text-align: left;
+            margin-bottom: 25px;
+        }
+        .form-group label {
+            display: block;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            color: var(--gold);
+        }
+        .form-group input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid var(--gray);
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 16px;
+            background: transparent;
+            transition: var(--transition);
+        }
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            <a href="index.html" class="logo-container" style="margin-bottom: 40px; display: inline-flex; flex-direction: column; align-items: center; text-decoration: none;">
+                <img src="Images/LOGO.jpg" alt="ISPHILO Logo" style="height: 60px; margin-bottom: 15px;">
+                <div class="logo-text">ISPHILO <span>FRAGANCE</span></div>
+            </a>
+            
+            <h2 style="font-family: 'Cormorant Garamond', serif; font-size: 32px; margin-bottom: 10px;">Join the Essence</h2>
+            <p style="font-family: 'Montserrat', sans-serif; font-size: 12px; opacity: 0.5; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 40px;">Create your exclusive account</p>
+
+            <form action="customer-dashboard.html">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" placeholder="Enter first name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" placeholder="Enter last name" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="Enter phone number" required>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" placeholder="Create password" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Confirm Password</label>
+                        <input type="password" placeholder="Confirm password" required>
+                    </div>
+                </div>
+
+                <div style="text-align: left; margin-bottom: 30px;">
+                    <label style="display: flex; align-items: center; gap: 10px; font-family: 'Montserrat', sans-serif; font-size: 11px; cursor: pointer;">
+                        <input type="checkbox" required style="width: auto;">
+                        I agree to the <a href="#" style="color: var(--gold); text-decoration: none; font-weight: 600;">Terms of Excellence</a>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-light" style="width: 100%; padding: 18px;">Create Account</button>
+            </form>
+
+            <p style="margin-top: 40px; font-family: 'Montserrat', sans-serif; font-size: 12px; opacity: 0.6; letter-spacing: 1px; text-transform: uppercase;">
+                Already a member? <a href="login.html" style="color: var(--gold); text-decoration: none; font-weight: 600;">Sign In</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+</body>
+</html>

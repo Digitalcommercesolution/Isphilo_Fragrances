@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Fragrances | ISPHILO FRAGANCE</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- SEARCH OVERLAY -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-close" id="closeSearch"><i class="fas fa-times"></i></div>
+        <div class="search-input-container">
+            <input type="text" id="searchInput" placeholder="Search for your signature scent...">
+            <div class="search-results" id="searchResults">
+                <!-- Results will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/27766834283" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- HEADER -->
+    <header id="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo-container">
+                <img src="Images/LOGO.jpg" alt="ISPHILO Logo" class="logo-img">
+                <div class="logo-text">ISPHILO <span>FRAGANCE</span></div>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="specials.html">Specials</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="nav-icons">
+                <a href="javascript:void(0)" id="openSearch"><i class="fas fa-search"></i></a>
+                <a href="login.html"><i class="fas fa-user"></i></a>
+                <a href="cart.html" style="position: relative;">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SHOP HEADER -->
+    <section class="section" style="padding-top: 180px; padding-bottom: 60px; background: var(--white);">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-subtitle">Exquisite Collection</p>
+                <h2 class="section-title">Shop All Fragrances</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="shop-filters">
+                <div class="filter-group">
+                    <div class="filter-item">
+                        <select id="categoryFilter">
+                            <option value="all">All Categories</option>
+                            <option value="ladies">Ladies Fragrances</option>
+                            <option value="men">Men's Colognes</option>
+                            <option value="lotions">Lotions</option>
+                            <option value="home">Home Fragrance</option>
+                        </select>
+                    </div>
+                    <div class="filter-item">
+                        <select id="sortFilter">
+                            <option value="featured">Sort By: Featured</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="newest">Newest First</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="results-count">
+                    <p style="font-family: 'Montserrat', sans-serif; font-size: 12px; color: var(--gold); letter-spacing: 1px;">Showing 12 products</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT GRID -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="product-grid" style="grid-template-columns: repeat(3, 1fr);">
+                <!-- Product 1 -->
+                <div class="product-card" onclick="window.location.href='product-details.html'">
+                    <div class="product-image">
+                        <img src="Images/IMG-20260316-WA0035.jpg" alt="Midnight Rose">
+                        <div class="product-badge">Best Seller</div>
+                        <div class="product-overlay">
+                            <div class="product-actions">
+                                <button onclick="event.stopPropagation(); addToCart('Midnight Rose', 495)"><i class="fas fa-shopping-bag"></i></button>
+                                <button onclick="event.stopPropagation(); window.location.href='product-details.html'"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Ladies Fragrances</p>
+                        <h5 class="product-name">Midnight Rose</h5>
+                        <p class="product-price">R 495.00</p>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card" onclick="window.location.href='product-details.html'">
+                    <div class="product-image">
+                        <img src="Images/IMG-20260316-WA0036.jpg" alt="Oceanic Blue">
+                        <div class="product-badge">New Arrival</div>
+                        <div class="product-overlay">
+                            <div class="product-actions">
+                                <button onclick="event.stopPropagation(); addToCart('Oceanic Blue', 600)"><i class="fas fa-shopping-bag"></i></button>
+                                <button onclick="event.stopPropagation(); window.location.href='product-details.html'"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Men's Colognes</p>
+                        <h5 class="product-name">Oceanic Blue</h5>
+                        <p class="product-price">R 600.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" onclick="window.location.href='product-details.html'">
+                    <div class="product-image">
+                        <img src="Images/IMG-20260316-WA0037.jpg" alt="Summer Breeze">
+                        <div class="product-overlay">
+                            <div class="product-actions">
+                                <button onclick="event.stopPropagation(); addToCart('Summer Breeze', 450)"><i class="fas fa-shopping-bag"></i></button>
+                                <button onclick="event.stopPropagation(); window.location.href='product-details.html'"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Ladies Fragrances</p>
+                        <h5 class="product-name">Summer Breeze</h5>
+                        <p class="product-price">R 450.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" onclick="window.location.href='product-details.html'">
+                    <div class="product-image">
+                        <img src="Images/IMG-20260316-WA0038.jpg" alt="Midnight Leather">
+                        <div class="product-overlay">
+                            <div class="product-actions">
+                                <button onclick="event.stopPropagation(); addToCart('Midnight Leather', 650)"><i class="fas fa-shopping-bag"></i></button>
+                                <button onclick="event.stopPropagation(); window.location.href='product-details.html'"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Men's Colognes</p>
+                        <h5 class="product-name">Midnight Leather</h5>
+                        <p class="product-price">R 650.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" onclick="window.location.href='product-details.html'">
+                    <div class="product-image">
+                        <img src="Images/IMG-20260316-WA0039.jpg" alt="Velvet Orchid">
+                        <div class="product-overlay">
+                            <div class="product-actions">
+                                <button onclick="event.stopPropagation(); addToCart('Velvet Orchid', 520)"><i class="fas fa-shopping-bag"></i></button>
+                                <button onclick="event.stopPropagation(); window.location.href='product-details.html'"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Ladies Fragrances</p>
+                        <h5 class="product-name">Velvet Orchid</h5>
+                        <p class="product-price">R 520.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" onclick="window.location.href='product-details.html'">
+                    <div class="product-image">
+                        <img src="Images/IMG-20260316-WA0040.jpg" alt="Golden Amber">
+                        <div class="product-overlay">
+                            <div class="product-actions">
+                                <button onclick="event.stopPropagation(); addToCart('Golden Amber', 580)"><i class="fas fa-shopping-bag"></i></button>
+                                <button onclick="event.stopPropagation(); window.location.href='product-details.html'"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Unisex Fragrances</p>
+                        <h5 class="product-name">Golden Amber</h5>
+                        <p class="product-price">R 580.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card" onclick="window.location.href='product-details.html'">
+                    <div class="product-image">
+                        <img src="Images/IMG-20260316-WA0041.jpg" alt="Citrus Bloom">
+                        <div class="product-overlay">
+                            <div class="product-actions">
+                                <button onclick="event.stopPropagation(); addToCart('Citrus Bloom', 430)"><i class="fas fa-shopping-bag"></i></button>
+                                <button onclick="event.stopPropagation(); window.location.href='product-details.html'"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Lotions</p>
+                        <h5 class="product-name">Citrus Bloom</h5>
+                        <p class="product-price">R 430.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card" onclick="window.location.href='product-details.html'">
+                    <div class="product-image">
+                        <img src="Images/IMG-20260316-WA0042.jpg" alt="Dark Musk">
+                        <div class="product-overlay">
+                            <div class="product-actions">
+                                <button onclick="event.stopPropagation(); addToCart('Dark Musk', 620)"><i class="fas fa-shopping-bag"></i></button>
+                                <button onclick="event.stopPropagation(); window.location.href='product-details.html'"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Men's Colognes</p>
+                        <h5 class="product-name">Dark Musk</h5>
+                        <p class="product-price">R 620.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card" onclick="window.location.href='product-details.html'">
+                    <div class="product-image">
+                        <img src="Images/IMG-20260316-WA0043.jpg" alt="Rose Petals">
+                        <div class="product-overlay">
+                            <div class="product-actions">
+                                <button onclick="event.stopPropagation(); addToCart('Rose Petals', 480)"><i class="fas fa-shopping-bag"></i></button>
+                                <button onclick="event.stopPropagation(); window.location.href='product-details.html'"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Ladies Fragrances</p>
+                        <h5 class="product-name">Rose Petals</h5>
+                        <p class="product-price">R 480.00</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="text-center mt-5 pt-4">
+                <div style="display: flex; justify-content: center; gap: 10px;">
+                    <a href="#" class="btn btn-light" style="padding: 10px 20px; font-size: 12px;">1</a>
+                    <a href="#" class="btn" style="padding: 10px 20px; font-size: 12px; color: var(--charcoal); border-color: var(--gray);">2</a>
+                    <a href="#" class="btn" style="padding: 10px 20px; font-size: 12px; color: var(--charcoal); border-color: var(--gray);">3</a>
+                    <a href="#" class="btn" style="padding: 10px 20px; font-size: 12px; color: var(--charcoal); border-color: var(--gray);"><i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about reveal">
+                    <a href="index.html" class="logo-container" style="color: white; margin-bottom: 20px; display: flex;">
+                        <img src="Images/LOGO.jpg" alt="ISPHILO Logo" style="height: 40px; margin-right: 15px;">
+                        <div class="logo-text" style="color: white;">ISPHILO <span style="color: var(--gold);">FRAGANCE</span></div>
+                    </a>
+                    <p>
+                        Premium fragrance brand established in 2018, dedicated to providing 
+                        high-quality, long-lasting fragrances for the modern individual.
+                    </p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/isphilo/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/iqabunga_isphilo/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@iphilo_fragrance" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/27766834283" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links reveal">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop All</a></li>
+                        <li><a href="specials.html">Specials</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="fragrance-guide.html">Fragrance Guide</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links reveal">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="order-tracking.html">Track Order</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact reveal">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Fragrance Lane, Scent City</p>
+                    <p><i class="fas fa-phone"></i> +27 76 683 4283</p>
+                    <p><i class="fas fa-envelope"></i> info@isphilo.co.za</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 <span>ISPHILO FRAGANCE</span>. All rights reserved. Est. 2018</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal();
+
+        $(window).scroll(function() {
+            if ($(window).scrollTop() > 50) {
+                $('#header').addClass('scrolled');
+            } else {
+                $('#header').removeClass('scrolled');
+            }
+        });
+
+        $('.mobile-menu-toggle').click(function() {
+            $('.nav-menu').toggleClass('active');
+            $(this).find('i').toggleClass('fa-bars fa-times');
+        });
+
+        // Search Functionality
+        const products = [
+            { name: 'Midnight Rose', price: 495, category: 'Ladies Fragrances', image: 'Images/IMG-20260316-WA0035.jpg' },
+            { name: 'Oceanic Blue', price: 600, category: "Men's Colognes", image: 'Images/IMG-20260316-WA0036.jpg' },
+            { name: 'Summer Breeze', price: 450, category: 'Ladies Fragrances', image: 'Images/IMG-20260316-WA0037.jpg' },
+            { name: 'Midnight Leather', price: 650, category: "Men's Colognes", image: 'Images/IMG-20260316-WA0038.jpg' },
+            { name: 'Velvet Orchid', price: 520, category: 'Ladies Fragrances', image: 'Images/IMG-20260316-WA0039.jpg' },
+            { name: 'Golden Amber', price: 580, category: 'Unisex Fragrances', image: 'Images/IMG-20260316-WA0040.jpg' },
+            { name: 'Citrus Bloom', price: 430, category: 'Lotions', image: 'Images/IMG-20260316-WA0041.jpg' },
+            { name: 'Dark Musk', price: 620, category: "Men's Colognes", image: 'Images/IMG-20260316-WA0042.jpg' },
+            { name: 'Rose Petals', price: 480, category: 'Ladies Fragrances', image: 'Images/IMG-20260316-WA0043.jpg' }
+        ];
+
+        $('#openSearch').click(function() {
+            $('#searchOverlay').fadeIn();
+            $('#searchInput').focus();
+            $('body').css('overflow', 'hidden');
+        });
+
+        $('#closeSearch').click(function() {
+            $('#searchOverlay').fadeOut();
+            $('body').css('overflow', 'auto');
+        });
+
+        $('#searchInput').on('input', function() {
+            const query = $(this).val().toLowerCase();
+            const results = products.filter(p => p.name.toLowerCase().includes(query) || p.category.toLowerCase().includes(query));
+            
+            let html = '';
+            results.forEach(p => {
+                html += `
+                    <div class="product-card" onclick="window.location.href='product-details.html'">
+                        <div class="product-image" style="height: 200px;">
+                            <img src="${p.image}" alt="${p.name}">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">${p.category}</p>
+                            <h5 class="product-name">${p.name}</h5>
+                            <p class="product-price">R ${p.price}.00</p>
+                        </div>
+                    </div>
+                `;
+            });
+            $('#searchResults').html(html);
+        });
+
+        function addToCart(name, price) {
+            let count = parseInt($('.cart-count').text());
+            $('.cart-count').text(count + 1);
+            alert(name + ' added to cart!');
+        }
+    </script>
+</body>
+</html>

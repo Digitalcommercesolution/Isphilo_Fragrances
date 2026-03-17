@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Fragrance Guide | ISPHILO FRAGANCE</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .guide-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            margin-bottom: 100px;
+        }
+        .guide-content h3 {
+            font-size: 36px;
+            font-family: 'Cormorant Garamond', serif;
+            margin-bottom: 25px;
+            text-transform: none;
+            color: var(--gold);
+        }
+        .guide-image {
+            height: 500px;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        .guide-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        .guide-image:hover img {
+            transform: scale(1.05);
+        }
+        .notes-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+        .note-card {
+            background: var(--white);
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.02);
+            transition: var(--transition);
+        }
+        .note-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+        }
+        .note-icon {
+            font-size: 32px;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+        @media (max-width: 992px) {
+            .guide-section {
+                grid-template-columns: 1fr;
+            }
+            .notes-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/27766834283" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- HEADER -->
+    <header id="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo-container">
+                <img src="Images/LOGO.jpg" alt="ISPHILO Logo" class="logo-img">
+                <div class="logo-text">ISPHILO <span>FRAGANCE</span></div>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="specials.html">Specials</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="nav-icons">
+                <a href="javascript:void(0)" id="openSearch"><i class="fas fa-search"></i></a>
+                <a href="login.html"><i class="fas fa-user"></i></a>
+                <a href="cart.html" style="position: relative;">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- GUIDE HERO -->
+    <section class="section" style="padding-top: 180px; background: var(--white);">
+        <div class="container">
+            <div class="section-header text-center">
+                <p class="section-subtitle">Fragrance Mastery</p>
+                <h2 class="section-title">The Art of Scent</h2>
+                <div class="section-divider"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GUIDE CONTENT -->
+    <section class="section">
+        <div class="container">
+            <!-- Section 1: Fragrance Pyramid -->
+            <div class="guide-section">
+                <div class="guide-content reveal">
+                    <h3>Understanding the Fragrance Pyramid</h3>
+                    <p>Every fragrance is a complex symphony of scents that unfold over time. We categorize these as Top, Heart, and Base notes, each playing a vital role in your olfactory experience.</p>
+                    <div class="notes-grid">
+                        <div class="note-card">
+                            <div class="note-icon"><i class="fas fa-wind"></i></div>
+                            <h4 style="font-size: 14px; margin-bottom: 10px;">Top Notes</h4>
+                            <p style="font-size: 14px; opacity: 0.7;">The initial impression. Fresh and light, these scents fade after 15-30 minutes.</p>
+                        </div>
+                        <div class="note-card">
+                            <div class="note-icon"><i class="fas fa-spa"></i></div>
+                            <h4 style="font-size: 14px; margin-bottom: 10px;">Heart Notes</h4>
+                            <p style="font-size: 14px; opacity: 0.7;">The soul of the fragrance. These develop after the top notes dissipate, lasting 2-4 hours.</p>
+                        </div>
+                        <div class="note-card">
+                            <div class="note-icon"><i class="fas fa-seedling"></i></div>
+                            <h4 style="font-size: 14px; margin-bottom: 10px;">Base Notes</h4>
+                            <p style="font-size: 14px; opacity: 0.7;">The foundation. Deep and long-lasting, these provide the final, lingering trail.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="guide-image reveal">
+                    <img src="Images/IMG-20260316-WA0032.jpg" alt="Fragrance Notes">
+                </div>
+            </div>
+
+            <!-- Section 2: Application Tips -->
+            <div class="guide-section" style="direction: rtl;">
+                <div class="guide-content reveal" style="direction: ltr;">
+                    <h3>How to Apply Your Essence</h3>
+                    <p>To ensure your ISPHILO fragrance performs at its best, follow these application rituals:</p>
+                    <ul style="list-style: none; margin-top: 25px;">
+                        <li style="margin-bottom: 15px;"><i class="fas fa-check" style="color: var(--gold); margin-right: 15px;"></i> Apply to pulse points: wrists, neck, and behind ears.</li>
+                        <li style="margin-bottom: 15px;"><i class="fas fa-check" style="color: var(--gold); margin-right: 15px;"></i> Do not rub your wrists together; it "crushes" the delicate notes.</li>
+                        <li style="margin-bottom: 15px;"><i class="fas fa-check" style="color: var(--gold); margin-right: 15px;"></i> Moisturize your skin before application for longer-lasting scent.</li>
+                        <li style="margin-bottom: 15px;"><i class="fas fa-check" style="color: var(--gold); margin-right: 15px;"></i> Spray from a distance of 15-20cm.</li>
+                    </ul>
+                </div>
+                <div class="guide-image reveal">
+                    <img src="Images/IMG-20260316-WA0033.jpg" alt="Applying Perfume">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about reveal">
+                    <a href="index.html" class="logo-container" style="color: white; margin-bottom: 20px; display: flex;">
+                        <img src="Images/LOGO.jpg" alt="ISPHILO Logo" style="height: 40px; margin-right: 15px;">
+                        <div class="logo-text" style="color: white;">ISPHILO <span style="color: var(--gold);">FRAGANCE</span></div>
+                    </a>
+                    <p>
+                        Premium fragrance brand established in 2018, dedicated to providing 
+                        high-quality, long-lasting fragrances for the modern individual.
+                    </p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/isphilo/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/iqabunga_isphilo/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@iphilo_fragrance" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/27766834283" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links reveal">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop All</a></li>
+                        <li><a href="specials.html">Specials</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="fragrance-guide.html">Fragrance Guide</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links reveal">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="order-tracking.html">Track Order</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact reveal">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Fragrance Lane, Scent City</p>
+                    <p><i class="fas fa-phone"></i> +27 76 683 4283</p>
+                    <p><i class="fas fa-envelope"></i> info@isphilo.co.za</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 <span>ISPHILO FRAGANCE</span>. All rights reserved. Est. 2018</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal();
+
+        $(window).scroll(function() {
+            if ($(window).scrollTop() > 50) {
+                $('#header').addClass('scrolled');
+            } else {
+                $('#header').removeClass('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
